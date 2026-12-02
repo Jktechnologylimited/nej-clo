@@ -1,6 +1,7 @@
 import { privateMetadata } from "@/lib/seo";
 export const metadata = privateMetadata;
 import Link from "next/link";
+import { ChristmasTree } from "@/components/ChristmasTree";
 import { LogoutButton } from "@/components/LogoutButton";
 
 export default function AdminLayout({
@@ -14,7 +15,7 @@ export default function AdminLayout({
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
           <nav className="flex flex-wrap items-center gap-x-6 gap-y-3 font-mono-data text-xs tracking-[0.1em] text-ink/60">
             <Link href="/admin" className="flex items-center gap-1.5 transition hover:text-amber">
-              <span aria-hidden="true" className="text-sm leading-none">🎄</span>
+              <ChristmasTree />
               DASHBOARD
             </Link>
             <Link href="/admin/products" className="transition hover:text-amber">
