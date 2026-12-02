@@ -30,9 +30,10 @@ export async function Header() {
             accountLabel={session ? t.nav.account : t.nav.login}
             accountHref={session ? "/account" : "/account/login"}
           />
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex items-center gap-1.5">
             {/* eslint-disable-next-line @next/next/no-img-element -- small static brand asset, next/image config not worth it here */}
             <img src={branding?.logo ?? "/logo.png"} alt="NEJ" className="h-6 w-auto sm:h-7" />
+            <span aria-hidden="true" className="text-sm leading-none">🎄</span>
           </Link>
         </div>
 
